@@ -1,0 +1,13 @@
+# blabla_repos.yml
+
+repositories:
+  repos/blabla:
+    type: git
+    url: git@github.com:MYNAME/blabla.git
+    version: main
+  repos/create-blabla:
+    url: git@github.com:MYNAME/create-blabla.git
+    version: main
+  repos/ref_blabla_vag:
+    url: git@github.com:MYNAME/ref_blabla_vag.git
+    version: main
