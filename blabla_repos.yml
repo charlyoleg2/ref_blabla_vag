@@ -8,6 +8,6 @@ repositories:
   repos/create-blabla:
     url: git@github.com:MYNAME/create-blabla.git
     version: main
-  repos/ref_blabla_vag:
-    url: git@github.com:MYNAME/ref_blabla_vag.git
+  repos/blabla-vag:
+    url: git@github.com:MYNAME/blabla-vag.git
     version: main

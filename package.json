@@ -1,13 +1,13 @@
 {
-	"name": "blabla",
+	"name": "blabla-vag",
 	"version": "0.0.1",
 	"description": "top-repo that points to the other blabla repositories",
 	"private": true,
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/MYNAME/ref_blabla_vag.git"
+		"url": "git+https://github.com/MYNAME/blabla-vag.git"
 	},
-	"homepage": "https://github.com/MYNAME/ref_blabla_vag#readme",
+	"homepage": "https://github.com/MYNAME/blabla-vag#readme",
 	"author": "MYNAME",
 	"license": "ISC",
 	"keywords": [
